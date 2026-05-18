@@ -1,0 +1,11 @@
+- [Priya — User Profile](user_priya_profile.md) — 21-year-old student, part-time $300/month savings, TFSA $800, no emergency fund, beginner financial knowledge
+- [Priya — Goals](project_priya_goals.md) — Rent deposit $1,800 (goal_001, risk-flagged ETF intent), emergency fund deferred to next session
+- [Carlos — User Profile](user_carlos_profile.md) — 23yo co-op student, seasonal income $250/mo work term, $0 school term, no TFSA, no emergency fund
+- [Carlos — Credit Card Goal](goal_carlos_credit_card.md) — $3,200 balance, 18-month target, $178/mo required, feasibility flagged, risk_flag true
+- [Carlos — Emergency Fund Gap](project_carlos_emergency_fund_gap.md) — no emergency fund, surfaced session_001, recommended follow-up goal for session_002
+- [Jake — User Profile](user_jake_profile.md) — age 22, conservative risk (2/5), $150/month savings, no TFSA, no emergency fund, first session 2026-05-18
+- [Jake — Goals Session 001](project_jake_goals_session_001.md) — Emergency Fund ($2K, feasible) + House Down Payment ($50K est., not feasible, risk-flagged)
+- [Sam — User Profile](user_sam_profile.md) — Age 19, $100/month savings, no TFSA, no emergency fund, low-to-medium risk tolerance
+- [Sam — Goals Summary](goals_sam_summary.md) — Emergency fund ($1,000, achievable) + road trip ($6,500, at-risk, amount estimated), session 2026-05-18
+- [Aisha — User Profile](user_aisha_profile.md) — 20yo student, $200/mo savings, 4 goals ($10,900 total), no emergency fund, session 2026-05-18
+- [Aisha — Session 001 Summary](project_session_001.md) — Goals classified, feasibility gaps flagged, handoff ready; summer income is key variable
